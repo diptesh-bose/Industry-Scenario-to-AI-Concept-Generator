@@ -1,0 +1,5 @@
+{
+  "name": "Industry Scenario to AI Concept Generator",
+  "description": "An application that takes an industry-specific scenario, generates a structured plan using Gemini AI, and then produces a conceptual design for an AI agent or application based on that plan.",
+  "requestFramePermissions": []
+}
